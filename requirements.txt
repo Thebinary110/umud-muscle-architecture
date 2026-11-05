@@ -1,0 +1,9 @@
+torch>=2.4
+segmentation-models-pytorch>=0.5
+timm
+opencv-python-headless
+numpy
+pandas
+pillow
+paramiko
+setproctitle

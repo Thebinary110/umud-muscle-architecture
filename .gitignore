@@ -1,0 +1,13 @@
+data/
+runs/
+work/
+subs/
+lb/
+.venv/
+*.pt
+*.ckpt
+*.png
+*.csv
+*.jsonl
+*.log
+__pycache__/
