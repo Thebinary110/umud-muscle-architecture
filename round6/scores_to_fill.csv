@@ -1,0 +1,13 @@
+filename,direction,amount,rms_change,score
+R6_01_PA_offset_plus.csv,PA_offset,0.05,0.0500,
+R6_02_PA_offset_minus.csv,PA_offset,-0.05,0.0500,
+R6_03_PA_spread_plus.csv,PA_spread,0.02,0.0729,
+R6_04_PA_spread_minus.csv,PA_spread,-0.02,0.0729,
+R6_05_FL_offset_plus.csv,FL_offset,0.3,0.3000,
+R6_06_FL_offset_minus.csv,FL_offset,-0.3,0.3000,
+R6_07_FL_spread_plus.csv,FL_spread,0.01,0.2012,
+R6_08_FL_spread_minus.csv,FL_spread,-0.01,0.2012,
+R6_09_MT_offset_plus.csv,MT_offset,0.03,0.0300,
+R6_10_MT_offset_minus.csv,MT_offset,-0.03,0.0300,
+R6_11_MT_spread_plus.csv,MT_spread,0.01,0.0405,
+R6_12_MT_spread_minus.csv,MT_spread,-0.01,0.0405,
